@@ -18,19 +18,3 @@
 | 07 | Data Visualization | [Open Unit 7](https://chatgpt.com/share/6b13ddba-969c-83e8-b52d-e2de6232a0cd) |
 
 ---
-
-## 🎯 Exam Preparation
-
-- GTU Exam-Oriented Answers
-- Important Questions (2, 3 & 7 Marks)
-- Python Programs with Examples
-- Important Diagrams
-- Unit-wise Preparation
-
----
-
-**Subject:** Python for Data Science (PDS)
-
-**University:** Gujarat Technological University
-
-**Exam:** Winter 2026
